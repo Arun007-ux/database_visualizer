@@ -88,6 +88,8 @@ datanova/
         └── types/
             └── index.ts          # Shared TypeScript types
 ```
+<img width="1906" height="906" alt="Screenshot 2026-08-12 190010" src="https://github.com/user-attachments/assets/f0f06e45-e3ee-4b91-810a-2b67880866ce" />
+
 
 ---
 
